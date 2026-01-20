@@ -1,7 +1,8 @@
-@EmployeeAdminPortal_HostAddress = https://localhost:7169
+@EmployeeAdminPortal_HostAddress = https://localhost:7190
 
 GET {{EmployeeAdminPortal_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
 
